@@ -44,7 +44,8 @@
 ![123_3](https://github.com/Sellakumar1987/Ex.-No.-7---SIMULATION-OF-PRE--PROCESSING-IN-ADDITIVE-MANUFACTURING/assets/113594316/ebb3a944-eeb0-45e8-9841-d58997840c54)
 
 ## Output:
-<img width="1600" height="900" alt="ba5cc9f8-3c98-4a8c-b20d-236b553f685f" src="https://github.com/user-attachments/assets/bee76b86-eac7-4ff5-a6fb-ad8fa750ebd7" />
+<img width="687" height="290" alt="9b6d5557-a995-474c-852e-8f9466ccd73f" src="https://github.com/user-attachments/assets/e73ec6df-83f5-4618-9478-3b6c9a8454be" />
+
 
 ### Name:
 ### Register Number:
